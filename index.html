@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="title">Baku Sites Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="lang-switcher">
+            <button onclick="switchLang('az')" class="lang-btn">AZ</button>
+            <button onclick="switchLang('ru')" class="lang-btn">RU</button>
+            <button onclick="switchLang('en')" class="lang-btn">EN</button>
+        </div>
+        <h1 data-lang="main_title">Hazır Nikaş və Biznes Saytlar Kataloqu</h1>
+        <p data-lang="subtitle">Bakıda biznesiniz üçün peşəkar, sürətli və mobil uyğun veb-saytlar. Sifarişdən təhvilə qədər cəmi 24 saat.</p>
+    </header>
+
+    <main>
+        <section class="portfolio-grid">
+            <!-- 1. Coffeehouse -->
+            <div class="site-card">
+                <div class="card-badge" data-lang="badge_popular">Populyar</div>
+                <h3 data-lang="coffee_title">Coffeehouse Baku</h3>
+                <p data-lang="coffee_desc">Kafe və restoranlar üçün interaktiv menyu, içki sifarişi və WhatsApp inteqrasiyası.</p>
+                <div class="card-footer">
+                    <span class="price">30 ₼</span>
+                    <a href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
+                </div>
+            </div>
+
+            <!-- 2. Dentistry -->
+            <div class="site-card">
+                <h3 data-lang="dental_title">Dental Clinic Baku</h3>
+                <p data-lang="dental_desc">Stomatologiya klinikaları üçün qiymət kalkulyatoru, həkimlər və xidmətlər kataloqu.</p>
+                <div class="card-footer">
+                    <span class="price">50 ₼</span>
+                    <a href="https://ferid-agazade.github.io/dental-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
+                </div>
+            </div>
+
+            <!-- 3. Auto Detailing -->
+            <div class="site-card">
+                <h3 data-lang="detailing_title">Auto Detailing Baku</h3>
+                <p data-lang="detailing_desc">Avtomobil yuma və qoruma mərkəzləri üçün xidmət seçici və qiymət cədvəli.</p>
+                <div class="card-footer">
+                    <span class="price">50 ₼</span>
+                    <a href="https://ferid-agazade.github.io/detailing-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
+                </div>
+            </div>
+
+            <!-- 4. Barbershop -->
+            <div class="site-card">
+                <h3 data-lang="barber_title">Barbershop Baku</h3>
+                <p data-lang="barber_desc">Kişi salonları üçün usta seçimi, qiymətlər və dərhal rezervasiya forması.</p>
+                <div class="card-footer">
+                    <span class="price">50 ₼</span>
+                    <a href="https://ferid-agazade.github.io/barbershop-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
+                </div>
+            </div>
+
+            <!-- 5. Pilates -->
+            <div class="site-card">
+                <h3 data-lang="pilates_title">Pilates Studio Baku</h3>
+                <p data-lang="pilates_desc">İdman və sağlamlıq mərkəzləri üçün abunəlik kalkulyatoru və cədvəl.</p>
+                <div class="card-footer">
+                    <span class="price">50 ₼</span>
+                    <a href="https://ferid-agazade.github.io/pilates-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-section">
+            <h2 data-lang="order_header">Fərdi Sayt Sifarişi</h2>
+            <p data-lang="order_note">📱 İstənilən nömrə və ya WhatsApp biznes hesabı cəmi 5 dəqiqə ərzində sayta qoşulur.</p>
+            <div class="order-box">
+                <button class="whatsapp-order-btn" onclick="orderWhatsApp()" data-lang="whatsapp_btn">WhatsApp ilə Sifariş Et</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-lang="footer_text">Baku, Azerbaijan — Tel / WhatsApp: +994 50 555 33 22</p>
+    </footer>
+
+    <script>
+        const i18n = {
+            az: {
+                title: "Bakı Biznes Saytları Portfeli",
+                main_title: "Hazır Biznes Saytlar Kataloqu",
+                subtitle: "Bakıda fəaliyyət göstərən sahibkarlar üçün sürətli, mobil uyğun və peşəkar veb-saytlar.",
+                badge_popular: "Populyar",
+                coffee_title: "Coffeehouse Baku",
+                coffee_desc: "Kafe və restoranlar üçün interaktiv menyu, içki sifarişi və WhatsApp inteqrasiyası.",
+                dental_title: "Dental Clinic Baku",
+                dental_desc: "Stomatologiya klinikaları üçün qiymət kalkulyatoru, həkimlər və xidmətlər kataloqu.",
+                detailing_title: "Auto Detailing Baku",
+                detailing_desc: "Avtomobil yuma və qoruma mərkəzləri üçün xidmət seçici və qiymət cədvəli.",
+                barber_title: "Barbershop Baku",
+                barber_desc: "Kişi salonları üçün usta seçimi, qiymətlər və dərhal rezervasiya forması.",
+                pilates_title: "Pilates Studio Baku",
+                pilates_desc: "İdman və sağlamlıq mərkəzləri üçün abunəlik kalkulyatoru və cədvəl.",
+                view_demo: "Sayta bax",
+                order_header: "Fərdi Sayt Sifarişi",
+                order_note: "📱 İstənilən nömrə və ya WhatsApp biznes hesabı cəmi 5 dəqiqə ərzində sayta qoşulur.",
+                whatsapp_btn: "WhatsApp ilə Sifariş Et",
+                footer_text: "Bakı, Azərbaycan — Tel / WhatsApp: +994 50 555 33 22"
+            },
+            ru: {
+                title: "Портфолио Бизнес-Сайтов Баку",
+                main_title: "Каталог Готовых Бизнес-Сайтов",
+                subtitle: "Быстрые, мобильные и профессиональные веб-сайты для предпринимателей в Баку.",
+                badge_popular: "Популярный",
+                coffee_title: "Coffeehouse Baku",
+                coffee_desc: "Интерактивное меню для кафе и ресторанов с заказом в WhatsApp.",
+                dental_title: "Dental Clinic Baku",
+                dental_desc: "Калькулятор цен, каталог врачей и услуг для стоматологических клиник.",
+                detailing_title: "Auto Detailing Baku",
+                detailing_desc: "Выбор услуг и прайс-лист для центров детейлинга и автомоек.",
+                barber_title: "Barbershop Baku",
+                barber_desc: "Выбор мастеров, прайс и форма мгновенного бронирования для барбершопов.",
+                pilates_title: "Pilates Studio Baku",
+                pilates_desc: "Калькулятор абонементов и расписание для фитнес-студий.",
+                view_demo: "Открыть сайт",
+                order_header: "Заказать индивидуальный сайт",
+                order_note: "📱 Любой номер или бизнес-аккаунт WhatsApp подключается к сайту всего за 5 минут.",
+                whatsapp_btn: "Заказать через WhatsApp",
+                footer_text: "Баку, Азербайджан — Тел / WhatsApp: +994 50 555 33 22"
+            },
+            en: {
+                title: "Baku Business Websites Portfolio",
+                main_title: "Ready-Made Business Website Catalog",
+                subtitle: "Fast, mobile-ready, and professional websites for businesses in Baku.",
+                badge_popular: "Popular",
+                coffee_title: "Coffeehouse Baku",
+                coffee_desc: "Interactive menu, drink orders, and WhatsApp integration for cafes and restaurants.",
+                dental_title: "Dental Clinic Baku",
+                dental_desc: "Price calculator, doctor profiles, and service catalog for dental clinics.",
+                detailing_title: "Auto Detailing Baku",
+                detailing_desc: "Service selector and pricing for auto detailing and care centers.",
+                barber_title: "Barbershop Baku",
+                barber_desc: "Master selection, pricing, and instant booking for barbershops.",
+                pilates_title: "Pilates Studio Baku",
+                pilates_desc: "Membership calculator and schedule for fitness studios.",
+                view_demo: "View Website",
+                order_header: "Custom Website Order",
+                order_note: "📱 Any phone number or WhatsApp business account is connected to the site in just 5 minutes.",
+                whatsapp_btn: "Order via WhatsApp",
+                footer_text: "Baku, Azerbaijan — Tel / WhatsApp: +994 50 555 33 22"
+            }
+        };
+
+        function switchLang(lang) {
+            document.querySelectorAll('[data-lang]').forEach(el => {
+                const key = el.getAttribute('data-lang');
+                if (i18n[lang][key]) {
+                    el.textContent = i18n[lang][key];
+                }
+            });
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+
+        function orderWhatsApp() {
+            const text = encodeURIComponent("Salam! Mən hazır saytlardan birini sifariş etmək istəyirəm.");
+            window.open('https://wa.me/994505553322?text=' + text, '_blank');
+        }
+    </script>
+</body>
+</html>
