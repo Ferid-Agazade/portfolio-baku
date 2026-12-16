@@ -1,173 +1,192 @@
-<!DOCTYPE html>
-<html lang="az">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-lang="title">Baku Sites Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BakuSites | Сайты для бизнеса в Баку от 30 ₼</title>
+  <meta name="description" content="Посмотрите 6 сайтов для бизнеса в Баку, оцените выручку и соберите заявку на сайт от 30 ₼ в WhatsApp.">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:title" content="BakuSites | Bakıda biznes üçün saytlar">
+  <meta property="og:description" content="6 hazır nümunə. Saytların qiyməti 30 ₼-dən başlayır. AZ / RU / EN">
+  <meta property="og:image" content="https://ferid-agazade.github.io/portfolio-baku/assets/coffee.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff591e' d='M0 35 12 5h8L8 35zm11 0L23 5h8L19 35zm11 0 10-25 5 12-5 13z'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
 </head>
-<body>
-    <header>
-        <div class="lang-switcher">
-            <button onclick="switchLang('az')" class="lang-btn">AZ</button>
-            <button onclick="switchLang('ru')" class="lang-btn">RU</button>
-            <button onclick="switchLang('en')" class="lang-btn">EN</button>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M0 35 12 5h8L8 35zm11 0L23 5h8L19 35zm11 0 10-25 5 12-5 13z"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h.1M12 12h.1M16 12h.1M8 16h.1M12 16h.1M16 16h.1"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="m3 21 1.5-5A9.5 9.5 0 1 1 8 19.8Z"/><path fill="currentColor" stroke="none" d="M8 6.7q1-.5 1.5.4l1 2q.3.6-.3 1.1l-.7.8q1 2.2 3.7 3.4l.9-1.1q.4-.5 1-.2l2.2 1.1c.9.6 0 2.6-1.4 2.9-3.6.9-10.4-5.5-9.1-9.1Z"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>BakuSites</a>
+    <nav id="nav">
+      <a href="#work" data-t="navWork">Работы</a>
+      <a href="#calculator" data-t="calc">Калькулятор</a>
+      <a href="#order" data-t="plans">Тарифы</a>
+      <a href="#faq" data-t="faq">Вопросы</a>
+    </nav>
+    <div class="langs" role="group" aria-label="AZ / RU / EN">
+      <button lang="az" data-lang="az">AZ</button><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><button lang="en" data-lang="en">EN</button>
+    </div>
+    <a class="btn black header-order" href="#order"><span data-t="order">Заказать сайт</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="copy">
+        <div class="kicker"><span data-t="studio">Веб-студия</span><i></i><span data-t="from">от 30 ₼</span></div>
+        <h1><span data-t="line1">Сайты для</span><br><span data-t="line2">бизнеса в</span> <em><span data-t="city">Баку</span><svg viewBox="0 0 170 16" preserveAspectRatio="none"><path d="M3 13Q73 -1 166 7Q96 4 42 14" fill="currentColor" stroke-width="2.4"/></svg></em></h1>
+        <p data-t="lead">Клиент открывает ссылку в Instagram, видит цены и оформляет заказ в WhatsApp.</p>
+        <div class="actions">
+          <a class="btn orange" href="#work"><span data-t="see">Смотреть работы</span><svg aria-hidden="true" class="down"><use href="#arr"/></svg></a>
+          <a class="btn outline" href="#calculator"><svg aria-hidden="true"><use href="#calc"/></svg><span data-t="calc">Калькулятор</span></a>
         </div>
-        <h1 data-lang="main_title">Hazır Nikaş və Biznes Saytlar Kataloqu</h1>
-        <p data-lang="subtitle">Bakıda biznesiniz üçün peşəkar, sürətli və mobil uyğun veb-saytlar. Sifarişdən təhvilə qədər cəmi 24 saat.</p>
-    </header>
-
-    <main>
-        <section class="portfolio-grid">
-            <!-- 1. Coffeehouse -->
-            <div class="site-card">
-                <div class="card-badge" data-lang="badge_popular">Populyar</div>
-                <h3 data-lang="coffee_title">Coffeehouse Baku</h3>
-                <p data-lang="coffee_desc">Kafe və restoranlar üçün interaktiv menyu, içki sifarişi və WhatsApp inteqrasiyası.</p>
-                <div class="card-footer">
-                    <span class="price">30 ₼</span>
-                    <a href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
-                </div>
-            </div>
-
-            <!-- 2. Dentistry -->
-            <div class="site-card">
-                <h3 data-lang="dental_title">Dental Clinic Baku</h3>
-                <p data-lang="dental_desc">Stomatologiya klinikaları üçün qiymət kalkulyatoru, həkimlər və xidmətlər kataloqu.</p>
-                <div class="card-footer">
-                    <span class="price">50 ₼</span>
-                    <a href="https://ferid-agazade.github.io/dental-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
-                </div>
-            </div>
-
-            <!-- 3. Auto Detailing -->
-            <div class="site-card">
-                <h3 data-lang="detailing_title">Auto Detailing Baku</h3>
-                <p data-lang="detailing_desc">Avtomobil yuma və qoruma mərkəzləri üçün xidmət seçici və qiymət cədvəli.</p>
-                <div class="card-footer">
-                    <span class="price">50 ₼</span>
-                    <a href="https://ferid-agazade.github.io/detailing-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
-                </div>
-            </div>
-
-            <!-- 4. Barbershop -->
-            <div class="site-card">
-                <h3 data-lang="barber_title">Barbershop Baku</h3>
-                <p data-lang="barber_desc">Kişi salonları üçün usta seçimi, qiymətlər və dərhal rezervasiya forması.</p>
-                <div class="card-footer">
-                    <span class="price">50 ₼</span>
-                    <a href="https://ferid-agazade.github.io/barbershop-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
-                </div>
-            </div>
-
-            <!-- 5. Pilates -->
-            <div class="site-card">
-                <h3 data-lang="pilates_title">Pilates Studio Baku</h3>
-                <p data-lang="pilates_desc">İdman və sağlamlıq mərkəzləri üçün abunəlik kalkulyatoru və cədvəl.</p>
-                <div class="card-footer">
-                    <span class="price">50 ₼</span>
-                    <a href="https://ferid-agazade.github.io/pilates-baku/" target="_blank" class="demo-btn" data-lang="view_demo">Sayta bax</a>
-                </div>
-            </div>
-        </section>
-
-        <section class="order-section">
-            <h2 data-lang="order_header">Fərdi Sayt Sifarişi</h2>
-            <p data-lang="order_note">📱 İstənilən nömrə və ya WhatsApp biznes hesabı cəmi 5 dəqiqə ərzində sayta qoşulur.</p>
-            <div class="order-box">
-                <button class="whatsapp-order-btn" onclick="orderWhatsApp()" data-lang="whatsapp_btn">WhatsApp ilə Sifariş Et</button>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p data-lang="footer_text">Baku, Azerbaijan — Tel / WhatsApp: +994 50 555 33 22</p>
-    </footer>
-
-    <script>
-        const i18n = {
-            az: {
-                title: "Bakı Biznes Saytları Portfeli",
-                main_title: "Hazır Biznes Saytlar Kataloqu",
-                subtitle: "Bakıda fəaliyyət göstərən sahibkarlar üçün sürətli, mobil uyğun və peşəkar veb-saytlar.",
-                badge_popular: "Populyar",
-                coffee_title: "Coffeehouse Baku",
-                coffee_desc: "Kafe və restoranlar üçün interaktiv menyu, içki sifarişi və WhatsApp inteqrasiyası.",
-                dental_title: "Dental Clinic Baku",
-                dental_desc: "Stomatologiya klinikaları üçün qiymət kalkulyatoru, həkimlər və xidmətlər kataloqu.",
-                detailing_title: "Auto Detailing Baku",
-                detailing_desc: "Avtomobil yuma və qoruma mərkəzləri üçün xidmət seçici və qiymət cədvəli.",
-                barber_title: "Barbershop Baku",
-                barber_desc: "Kişi salonları üçün usta seçimi, qiymətlər və dərhal rezervasiya forması.",
-                pilates_title: "Pilates Studio Baku",
-                pilates_desc: "İdman və sağlamlıq mərkəzləri üçün abunəlik kalkulyatoru və cədvəl.",
-                view_demo: "Sayta bax",
-                order_header: "Fərdi Sayt Sifarişi",
-                order_note: "📱 İstənilən nömrə və ya WhatsApp biznes hesabı cəmi 5 dəqiqə ərzində sayta qoşulur.",
-                whatsapp_btn: "WhatsApp ilə Sifariş Et",
-                footer_text: "Bakı, Azərbaycan — Tel / WhatsApp: +994 50 555 33 22"
-            },
-            ru: {
-                title: "Портфолио Бизнес-Сайтов Баку",
-                main_title: "Каталог Готовых Бизнес-Сайтов",
-                subtitle: "Быстрые, мобильные и профессиональные веб-сайты для предпринимателей в Баку.",
-                badge_popular: "Популярный",
-                coffee_title: "Coffeehouse Baku",
-                coffee_desc: "Интерактивное меню для кафе и ресторанов с заказом в WhatsApp.",
-                dental_title: "Dental Clinic Baku",
-                dental_desc: "Калькулятор цен, каталог врачей и услуг для стоматологических клиник.",
-                detailing_title: "Auto Detailing Baku",
-                detailing_desc: "Выбор услуг и прайс-лист для центров детейлинга и автомоек.",
-                barber_title: "Barbershop Baku",
-                barber_desc: "Выбор мастеров, прайс и форма мгновенного бронирования для барбершопов.",
-                pilates_title: "Pilates Studio Baku",
-                pilates_desc: "Калькулятор абонементов и расписание для фитнес-студий.",
-                view_demo: "Открыть сайт",
-                order_header: "Заказать индивидуальный сайт",
-                order_note: "📱 Любой номер или бизнес-аккаунт WhatsApp подключается к сайту всего за 5 минут.",
-                whatsapp_btn: "Заказать через WhatsApp",
-                footer_text: "Баку, Азербайджан — Тел / WhatsApp: +994 50 555 33 22"
-            },
-            en: {
-                title: "Baku Business Websites Portfolio",
-                main_title: "Ready-Made Business Website Catalog",
-                subtitle: "Fast, mobile-ready, and professional websites for businesses in Baku.",
-                badge_popular: "Popular",
-                coffee_title: "Coffeehouse Baku",
-                coffee_desc: "Interactive menu, drink orders, and WhatsApp integration for cafes and restaurants.",
-                dental_title: "Dental Clinic Baku",
-                dental_desc: "Price calculator, doctor profiles, and service catalog for dental clinics.",
-                detailing_title: "Auto Detailing Baku",
-                detailing_desc: "Service selector and pricing for auto detailing and care centers.",
-                barber_title: "Barbershop Baku",
-                barber_desc: "Master selection, pricing, and instant booking for barbershops.",
-                pilates_title: "Pilates Studio Baku",
-                pilates_desc: "Membership calculator and schedule for fitness studios.",
-                view_demo: "View Website",
-                order_header: "Custom Website Order",
-                order_note: "📱 Any phone number or WhatsApp business account is connected to the site in just 5 minutes.",
-                whatsapp_btn: "Order via WhatsApp",
-                footer_text: "Baku, Azerbaijan — Tel / WhatsApp: +994 50 555 33 22"
-            }
-        };
-
-        function switchLang(lang) {
-            document.querySelectorAll('[data-lang]').forEach(el => {
-                const key = el.getAttribute('data-lang');
-                if (i18n[lang][key]) {
-                    el.textContent = i18n[lang][key];
-                }
-            });
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.remove('active');
-            });
-            event.target.classList.add('active');
-        }
-
-        function orderWhatsApp() {
-            const text = encodeURIComponent("Salam! Mən hazır saytlardan birini sifariş etmək istəyirəm.");
-            window.open('https://wa.me/994505553322?text=' + text, '_blank');
-        }
-    </script>
+      </div>
+      <div class="showcase">
+        <a id="feature" href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" rel="noopener noreferrer" aria-label="Ember &amp; Bloom">
+          <div class="devices" aria-hidden="true">
+            <svg class="rays" viewBox="0 0 76 78"><path d="M9 41 17 7m7 44L51 17M36 65l32-9"/></svg>
+            <div class="laptop"><div class="screen"></div></div><div class="base"></div>
+            <div class="phone"><div class="screen"></div></div>
+          </div>
+        </a>
+        <div class="carousel">
+          <button id="prev" aria-label="Назад"><svg aria-hidden="true"><use href="#arr"/></svg></button>
+          <div class="caption" aria-live="polite"><b id="current">01</b><span>/ 06</span><i></i><strong>Ember &amp; Bloom</strong></div>
+          <button id="next" aria-label="Далее"><svg aria-hidden="true"><use href="#arr"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="wrap section">
+    <div class="heading"><h2><span data-t="works">Наши работы</span><sup id="count">06</sup></h2>
+      <div class="filters" role="group">
+        <button data-filter="all" data-t="all" aria-pressed="true">Все</button>
+        <button data-filter="coffee" data-t="food" aria-pressed="false">Еда</button>
+        <button data-filter="dental" data-t="health" aria-pressed="false">Медицина</button>
+        <button data-filter="detailing" data-t="auto" aria-pressed="false">Авто</button>
+        <button data-filter="barber" data-t="beauty" aria-pressed="false">Красота</button>
+        <button data-filter="pilates" data-t="sport" aria-pressed="false">Спорт</button>
+        <button data-filter="agency" data-t="business" aria-pressed="false">Бизнес</button>
+      </div>
+    </div>
+    <div class="grid">
+      <article data-id="coffee">
+        <a class="photo" href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/coffee.jpg" alt="" decoding="async">
+          <span class="tag" data-t="coffee">Кофейня</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Ember &amp; Bloom</h3>
+        </a>
+        <div class="card-info"><p data-t="coffeeDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="dental">
+        <a class="photo" href="https://ferid-agazade.github.io/dental-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/dental.jpg" srcset="assets/screen/dental.jpg 1920w, assets/dental.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" decoding="async">
+          <span class="tag" data-t="dental">Стоматология</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Smile &amp; Soul</h3>
+        </a>
+        <div class="card-info"><p data-t="dentalDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="detailing">
+        <a class="photo" href="https://ferid-agazade.github.io/detailing-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/detailing.jpg" srcset="assets/screen/detailing.jpg 1920w, assets/detailing.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" decoding="async">
+          <span class="tag" data-t="detailing">Автодетейлинг</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Detailing Baku</h3>
+        </a>
+        <div class="card-info"><p data-t="detailingDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="barber">
+        <a class="photo" href="https://ferid-agazade.github.io/barbershop-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/barber.jpg" srcset="assets/screen/barber.jpg 1920w, assets/barber.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" loading="lazy" decoding="async">
+          <span class="tag" data-t="barber">Барбершоп</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Baku Barber Shop</h3>
+        </a>
+        <div class="card-info"><p data-t="barberDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="pilates">
+        <a class="photo" href="https://ferid-agazade.github.io/pilates-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/pilates.jpg" srcset="assets/screen/pilates.jpg 1920w, assets/pilates.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" loading="lazy" decoding="async">
+          <span class="tag" data-t="pilates">Пилатес</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Pilates &amp; Reformer</h3>
+        </a>
+        <div class="card-info"><p data-t="pilatesDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="agency">
+        <a class="photo" href="https://ferid-agazade.github.io/agency-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/agency.jpg" srcset="assets/screen/agency.jpg 1920w, assets/agency.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" loading="lazy" decoding="async">
+          <span class="tag" data-t="agency">Веб-студия</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>RENANDO</h3>
+        </a>
+        <div class="card-info"><p data-t="agencyDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+    </div>
+  </section>
+  <section id="calculator" class="section band">
+    <div class="wrap split">
+      <div>
+        <div class="kicker" data-t="calc"></div>
+        <h2 data-t="lost">Сколько заказов вы теряете?</h2>
+        <p data-t="scenario"></p>
+        <label for="traffic"><span data-t="visits">Сколько человек в день заходят в ваш Instagram</span><output id="visits" for="traffic">60</output></label>
+        <input type="range" id="traffic" min="10" max="200" value="60">
+        <div class="ends"><span>10</span><span>200</span></div>
+        <label for="ticket"><span data-t="ticket">Средний чек в ₼</span><output id="check" for="ticket">50 ₼</output></label>
+        <input type="range" id="ticket" min="5" max="150" value="50">
+        <div class="ends"><span>5 ₼</span><span>150 ₼</span></div>
+      </div>
+      <div class="result panel">
+        <p data-t="revenue"></p>
+        <div aria-live="polite" aria-atomic="true"><strong id="lostMoney"></strong><div id="lostOrders"></div></div>
+        <hr>
+        <p id="payback"></p>
+        <small data-t="caveat"></small>
+        <a class="btn orange" href="#order"><span data-t="compare"></span><svg aria-hidden="true" class="down"><use href="#arr"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section id="order" class="wrap section">
+    <div class="kicker" data-t="plans"></div><h2 data-t="build">Соберите свой сайт</h2>
+    <div class="split">
+      <form id="builder">
+        <fieldset><legend data-t="choose"></legend>
+          <label><input type="radio" name="plan" value="30" checked><span><b data-t="start"></b><small data-t="startInfo"></small></span><strong>30 ₼</strong></label>
+          <label><input type="radio" name="plan" value="50"><span><b data-t="biz"></b><small data-t="bizInfo"></small></span><strong>50 ₼</strong></label>
+          <label><input type="radio" name="plan" value="90"><span><b data-t="premium"></b><small data-t="premiumInfo"></small></span><strong>90 ₼</strong></label>
+        </fieldset>
+        <fieldset><legend data-t="extras"></legend>
+          <label><input type="checkbox" id="maps" value="15"><b data-t="maps"></b><strong>+15 ₼</strong></label>
+          <label><input type="checkbox" id="domain" value="10"><b data-t="domain"></b><strong>+10 ₼</strong></label>
+        </fieldset>
+      </form>
+      <aside class="panel summary">
+        <label for="example" data-t="example"></label>
+        <select id="example"><option value="" data-t="custom"></option></select>
+        <div id="lines"></div><hr>
+        <div class="total" aria-live="polite"><b data-t="total"></b><strong id="total"></strong></div>
+        <a id="whatsapp" class="btn black" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg><span data-t="send"></span></a>
+        <small data-t="recipient"></small>
+        <p class="note" data-t="number">Номер подключается за 5 минут</p>
+      </aside>
+    </div>
+  </section>
+  <section id="faq" class="wrap section">
+    <h2 data-t="questions">Частые вопросы</h2>
+    <div><details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+    <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+    <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+    <details><summary data-t="q5"></summary><p data-t="a5"></p></details>
+    <details><summary data-t="q6"></summary><p data-t="a6"></p></details></div>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>BakuSites</a><a href="#top"><span data-t="top">Наверх</span> ↑</a></footer>
 </body>
 </html>
