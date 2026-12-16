@@ -12,7 +12,15 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff591e' d='M0 35 12 5h8L8 35zm11 0L23 5h8L19 35zm11 0 10-25 5 12-5 13z'/%3E%3C/svg%3E">
   <link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=portfolio-currency"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      copy.premium = 'Кофейня с меню|Menyulu kafe|Café with menu';
+      copy.whatsappOrders = 'Заказы в WhatsApp|WhatsApp ilə sifarişlər|Orders via WhatsApp';
+      document.querySelector('.facts span:last-child').dataset.t = 'whatsappOrders';
+      render();
+    });
+  </script>
 <style>
 #currency{width:auto;display:inline-block;margin:0;padding:7px 4px;border:1px solid #8887;border-radius:9px;font:600 13px system-ui;background:transparent;color:inherit;cursor:pointer}
 #currency option{background:white;color:#151519}
@@ -50,8 +58,13 @@ header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-s
       <a href="#faq" data-t="faq">Вопросы</a>
     </nav>
     <div class="langs" role="group" aria-label="AZ / RU / EN">
-      <button lang="az" data-lang="az">AZ</button><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><button lang="en" data-lang="en">EN</button><select id="currency" aria-label="Valyuta / Валюта / Currency"><option value="AZN">AZN ₼</option><option value="USD">USD $</option><option value="EUR">EUR €</option></select>
+      <button lang="az" data-lang="az">AZ</button><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><button lang="en" data-lang="en">EN</button>
     </div>
+    <select id="currency" aria-label="Valyuta / Валюта / Currency">
+      <option value="AZN">AZN ₼</option>
+      <option value="USD">USD $</option>
+      <option value="EUR">EUR €</option>
+    </select>
     <a class="btn black header-order" href="#order"><span data-t="order">Заказать сайт</span><svg aria-hidden="true"><use href="#out"/></svg></a>
     <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
   </div>
@@ -66,7 +79,12 @@ header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-s
         <div class="actions">
           <a class="btn orange" href="#work"><span data-t="see">Смотреть работы</span><svg aria-hidden="true" class="down"><use href="#arr"/></svg></a>
           <a class="btn outline" href="#calculator"><svg aria-hidden="true"><use href="#calc"/></svg><span data-t="calc">Калькулятор</span></a>
-        </div><div class="facts"><span></span><span></span><span></span></div>
+        </div>
+        <div class="facts">
+          <span>Запуск за 24 часа</span>
+          <span>0 ₼/мес за хостинг</span>
+          <span>Заказы в WhatsApp</span>
+        </div>
       </div>
       <div class="showcase">
         <a id="feature" href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" rel="noopener noreferrer" aria-label="Ember &amp; Bloom">
