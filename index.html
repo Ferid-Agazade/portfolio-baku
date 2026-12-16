@@ -13,7 +13,25 @@
   <link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
-</head>
+<style>
+#currency{width:auto;display:inline-block;margin:0;padding:7px 4px;border:1px solid #8887;border-radius:9px;font:600 13px system-ui;background:transparent;color:inherit;cursor:pointer}
+#currency option{background:white;color:#151519}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:22px;max-width:525px}
+.facts span{display:grid;align-content:center;min-height:66px;padding:10px 8px;border-radius:12px;font:600 clamp(12px,1vw,14px)/1.35 system-ui;text-align:center;text-wrap:balance;background:#222326;color:white}
+.facts span:nth-child(2){background:#ffe2cb;color:#32190e}
+.agency .facts span{background:#31282f;color:#fff0eb;border:1px solid #634044}
+.agency .facts span:nth-child(2){background:#ffaba1;color:#211616}
+.agency .hero img{object-position:30% center}
+.agency .eyebrow{letter-spacing:.03em;text-transform:none}
+@media(max-width:1150px){.bar .header-order{display:none}}
+@media(max-width:740px){
+header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-size:12px!important;padding:6px 2px!important;min-width:22px!important}
+#currency{font-size:11px;padding:6px 0;max-width:68px}
+.bar .brand{font-size:18px}.bar .brand svg{width:23px}.bar #menu{width:26px}
+.facts span{padding:9px 4px;font-size:11px}.agency .brand{font-size:15px}
+}
+@media(max-width:370px){.bar .brand svg{display:none}.agency .brand{letter-spacing:0}.facts{gap:4px}}
+</style></head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
   <symbol id="logo" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M0 35 12 5h8L8 35zm11 0L23 5h8L19 35zm11 0 10-25 5 12-5 13z"/></symbol>
@@ -32,7 +50,7 @@
       <a href="#faq" data-t="faq">Вопросы</a>
     </nav>
     <div class="langs" role="group" aria-label="AZ / RU / EN">
-      <button lang="az" data-lang="az">AZ</button><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><button lang="en" data-lang="en">EN</button>
+      <button lang="az" data-lang="az">AZ</button><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><button lang="en" data-lang="en">EN</button><select id="currency" aria-label="Valyuta / Валюта / Currency"><option value="AZN">AZN ₼</option><option value="USD">USD $</option><option value="EUR">EUR €</option></select>
     </div>
     <a class="btn black header-order" href="#order"><span data-t="order">Заказать сайт</span><svg aria-hidden="true"><use href="#out"/></svg></a>
     <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
@@ -48,7 +66,7 @@
         <div class="actions">
           <a class="btn orange" href="#work"><span data-t="see">Смотреть работы</span><svg aria-hidden="true" class="down"><use href="#arr"/></svg></a>
           <a class="btn outline" href="#calculator"><svg aria-hidden="true"><use href="#calc"/></svg><span data-t="calc">Калькулятор</span></a>
-        </div>
+        </div><div class="facts"><span></span><span></span><span></span></div>
       </div>
       <div class="showcase">
         <a id="feature" href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" rel="noopener noreferrer" aria-label="Ember &amp; Bloom">

@@ -16,7 +16,7 @@ const copy = {
   order:'Заказать сайт|Sayt sifariş et|Order a site', menu:'Меню|Menyu|Menu',
   studio:'Веб-студия|Veb-studiya|Web studio',from:'от 30 ₼|30 ₼-dən|From 30 ₼',
   line1:'Сайты для|Biznesiniz üçün|Websites for',line2:'бизнеса в|saytlar|businesses in',city:'Баку|Bakıda|Baku',
-  lead:'Стоматология, детейлинг, барбершоп, пилатес и сайт-визитка от 30 до 40 ₼. Кофейня с интерактивным меню за 60 ₼.|Stomatologiya, avtoqulluq, bərbərxana, pilates və vizit kartı saytları 30-40 ₼. İnteraktiv menyulu qəhvə evi saytı 60 ₼.|Dental, car detailing, barber, Pilates and business profile sites cost 30 to 40 ₼. A café site with an interactive menu costs 60 ₼.',
+  lead:'Страница с ценами за 30 ₼, сайт на трёх языках за 40 ₼, меню или каталог с корзиной за 60 ₼.|Qiymət siyahısı olan səhifə 30 ₼, üçdilli sayt 40 ₼, səbətli menyu və ya kataloq 60 ₼.|A price list page for 30 ₼, a multilingual site for 40 ₼, or a menu or catalogue with a cart for 60 ₼.',
   see:'Смотреть работы|İşlərə bax|Explore work', works:'Наши работы|İşlərimiz|Our work',
   prev:'Предыдущий проект|Əvvəlki layihə|Previous project',next:'Следующий проект|Növbəti layihə|Next project',
   all:'Все|Hamısı|All',food:'Еда|Qida|Food',health:'Медицина|Tibb|Health',auto:'Авто|Avto|Auto',beauty:'Красота|Gözəllik|Beauty',sport:'Спорт|İdman|Fitness',business:'Бизнес|Biznes|Business',
@@ -40,7 +40,7 @@ const copy = {
   revenue:'Возможная упущенная выручка за месяц|Bir ayda itirə biləcəyiniz gəlir|Potential missed revenue per month',
   caveat:'Считаем по выручке без вычета расходов. Доля 1% взята для примера. Фактический результат зависит от спроса и вашей маржи.|Hesablamada xərclər çıxılmayıb. 1% nümunədir. Nəticə tələbdən və mənfəət marjanızdan asılıdır.|This estimate uses sales before costs. The 1% rate is illustrative. Actual results depend on demand and profit margins.',
   compare:'Сравнить тарифы|Tarifləri müqayisə et|Compare plans',build:'Соберите свой сайт|Saytınızı seçin|Build your quote',
-  choose:'Выберите тариф|Tarif seçin|Choose a plan',start:'Старт|Start|Start',biz:'Бизнес|Biznes|Business',premium:'Премиум|Premium|Premium',
+  choose:'Выберите тариф|Tarif seçin|Choose a plan',start:'Старт|Start|Start',biz:'Бизнес|Biznes|Business',premium:'Премиум · Кофейня или каталог|Premium · Menyu və ya kataloq|Premium · Café or catalogue',
   startInfo:'Одна страница с услугами, ценами и кнопкой WhatsApp.|Xidmətlər, qiymətlər və WhatsApp düyməsi olan bir səhifə.|One page with services, prices and a WhatsApp button.',
   bizInfo:'Всё из «Старта», выбор услуг и три языка (AZ, RU, EN).|Start tarifinə əlavə olaraq xidmət seçimi və üç dil (AZ, RU, EN).|Everything in Start, plus service selection and three languages (AZ, RU, EN).',
   premiumInfo:'Кофейня с интерактивным меню, выбором размера, молока и добавок, корзиной и заказом в WhatsApp.|Qəhvə evi üçün interaktiv menyu, ölçü, süd və əlavələr seçimi, səbət və WhatsApp vasitəsilə sifariş.|A café site with an interactive menu, size, milk and extra options, a basket and WhatsApp ordering.',
@@ -48,7 +48,7 @@ const copy = {
   example:'Пример для вашего сайта|Saytınız üçün nümunə|Design reference',custom:'Обсудим свой вариант|Öz variantımı müzakirə edək|Discuss a custom design',
   total:'Итого|Cəmi|Total',send:'Заявка в WhatsApp|WhatsApp-da sifariş et|Order on WhatsApp',
   recipient:'В WhatsApp выберите чат со студией и отправьте готовый текст.|WhatsApp-da studiya ilə söhbəti seçib hazır mətni göndərin.|Select the studio chat in WhatsApp and send the prepared message.',
-  number:'Номер подключается за 5 минут|Nömrə 5 dəqiqəyə qoşulur|We can connect your number in 5 minutes',
+  number:'Номер подключается за 5 минут|Nömrə 5 dəqiqəyə qoşulur|Phone connects in 5 min',
   hello:'Здравствуйте! Хочу заказать сайт в Баку.|Salam! Bakıda sayt sifariş etmək istəyirəm.|Hello! I’d like to order a website in Baku.',
   plan:'Тариф|Tarif|Plan',ref:'Пример|Nümunə|Reference',when:'Какие материалы нужны и когда можно запустить сайт?|Hansı materiallar lazımdır və saytı nə vaxt işə sala bilərik?|What materials do you need and when can we launch?',
   questions:'Частые вопросы|Tez-tez verilən suallar|Common questions',top:'Наверх|Yuxarı|Back to top',
@@ -65,10 +65,31 @@ const copy = {
   q6:'Как менять цены после запуска?|Sonra qiymətləri necə dəyişmək olar?|How do I change prices later?',
   a6:'Пришлите новый прайс и дату, с которой он действует. До внесения правок согласуем стоимость и срок. Если хотите обновлять цены сами, укажите это в заявке.|Yeni qiymət siyahısını və qüvvəyə minəcəyi tarixi göndərin. Dəyişikliklərin vaxtını və qiymətini əvvəlcədən razılaşdıraq. Qiymətləri özünüz yeniləmək istəyirsinizsə, sifarişdə yazın.|Send the revised list and the date it takes effect. We’ll agree on the cost and timing before making changes. If you want to edit prices yourself, mention it in your request.'
 };
-const t = key => copy[key].split('|')[languages.indexOf(lang)];
+const t = key => priceText(copy[key].split('|')[languages.indexOf(lang)]);
 const cards = all('article');
 const examples = $('#example');
-const money = n => new Intl.NumberFormat(lang).format(n)+' ₼';
+
+const selector=document.getElementById('currency');
+const rates={AZN:[30,40,60],USD:[29,49,79],EUR:[27,45,75]};
+try{selector.value=new URLSearchParams(location.search).get('currency')||localStorage.getItem('web.currency')||'AZN'}catch{}
+if(!selector.value)selector.value='AZN';
+const tier=i=>rates[selector.value][i];
+const symbol=()=>({AZN:'₼',USD:'$',EUR:'€'})[selector.value];
+const money=n=>selector.value==='AZN'?n+' ₼':symbol()+n;
+const priceText=s=>s.replace(/(30|40|60|10) ₼/g,(_,n)=>money(n==='10'?10:tier(['30','40','60'].indexOf(n)))).replaceAll('₼',symbol());
+function marketUI(){
+ const zero=money(0);
+ const labels={az:['24 saata hazır',zero+'/ay hostinq','Sifarişlər birbaşa WhatsApp-a'],ru:['Запуск за 24 часа',zero+'/мес за хостинг','Заказы сразу в WhatsApp'],en:['Live in 24 hours','Hosting at '+zero+'/month','Orders via WhatsApp']}[lang];
+ document.querySelectorAll('.facts span').forEach((el,i)=>el.textContent=labels[i]);
+ document.querySelectorAll('input[name=plan],#maps,#domain').forEach(el=>el.closest('label').querySelector('strong').textContent=(el.name==='plan'?'':'+')+money(quotePrice(el)));
+ document.querySelectorAll('#calculator .ends span').forEach(el=>{if(el.textContent.match(/[₼$€]/))el.textContent=money(el.textContent.match(/\d+/)[0])});
+}
+const quotePrice=el=>el.name==='plan'?tier(['30','40','60'].indexOf(el.value)):+el.value;
+selector.onchange=()=>{
+ try{localStorage.setItem('web.currency',selector.value);const u=new URL(location.href);u.searchParams.set('currency',selector.value);history.replaceState(null,'',u)}catch{}
+ render();
+};
+
 let slide = 0;
 let filter = 'all';
 const mini = {
@@ -143,20 +164,13 @@ function calculate(){
     az:'30 gündə təxminən '+orders+' sifariş',
     en:'About '+orders+' orders in 30 days'
   }[lang];
-  const start=Math.ceil(30/avg),biz=Math.ceil(40/avg);
-  const receipt=n=>n+' '+({one:'чек',few:'чека',many:'чеков'}[new Intl.PluralRules('ru').select(n)]);
-  $('#payback').textContent={
-    ru:avg>=40 ? 'Одного нового клиента с чеком '+money(avg)+' хватит, чтобы покрыть стоимость «Старта» (30 ₼) или «Бизнеса» (40 ₼).' :
-    'При среднем чеке '+money(avg)+' для покрытия цены «Старта» (30 ₼) '+(start===1?'нужен ':'нужно ')+receipt(start)+', для «Бизнеса» (40 ₼) нужно '+receipt(biz)+'.',
-    az:avg>=40 ? 'Bir yeni müştərinin '+money(avg)+' məbləğində sifarişi Start (30 ₼) və ya Biznes (40 ₼) tarifinin dəyərini ödəyir.' :
-    'Orta çek '+money(avg)+' olduqda Start (30 ₼) üçün '+start+', Biznes (40 ₼) üçün '+biz+' sifariş kifayətdir.',
-    en:avg>=40 ? 'One new customer spending '+money(avg)+' covers the price of Start (30 ₼) or Business (40 ₼).' :
-    'At '+money(avg)+' per order, Start (30 ₼) takes '+start+' order'+(start===1?'':'s')+' to cover. Business (40 ₼) takes '+biz+'.'
-  }[lang];
+  const needed=[0,1,2].map(i=>[t('start'),t('biz'),t('premium')][i]+' ('+money(tier(i))+') '+Math.ceil(tier(i)/avg));
+  $('#payback').textContent={ru:'Сколько заказов покроют цену сайта? ',az:'Saytın xərcini neçə sifariş ödəyər? ',en:'How many orders cover the site price? '}[lang]+needed.join(' · ');
+
 }
 function updateQuote(){
   const selected=all('#builder input:checked');
-  const total=selected.reduce((sum,input)=>sum+Number(input.value),0);
+  const total=selected.reduce((sum,input)=>sum+quotePrice(input),0);
   const card=cards.find(c=>c.dataset.id===examples.value);
   const ref=card?t(card.dataset.id)+' · '+card.querySelector('h3').textContent+' '+card.querySelector('.photo').href:t('custom');
   const lines=[t('hello'), t('ref')+' · '+ref];
@@ -164,7 +178,7 @@ function updateQuote(){
   for(const input of selected){
     const name=input.closest('label').querySelector('b').textContent;
     const row=document.createElement('p'),amount=document.createElement('b');
-    amount.textContent=money(input.value);
+    amount.textContent=money(quotePrice(input));
     row.append(name,amount);
     $('#lines').append(row);
     lines.push((input.name==='plan'?t('plan')+' · ':'')+name+' · '+amount.textContent);
@@ -191,6 +205,7 @@ $('#builder').oninput=e=>{
 $('#builder').onsubmit=e=>e.preventDefault();
 
 function render(){
+  marketUI();
   document.documentElement.lang=lang;
   document.title='BakuSites | '+t('title');
   $('meta[name=description]').content=t('lead');
